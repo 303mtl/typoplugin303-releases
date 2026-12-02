@@ -10,7 +10,7 @@ Type a word and watch it react to the music. It runs in block, grid, slice, glit
 
 **Mac:** [Get the latest version](https://github.com/303mtl/typoplugin303-releases/releases/latest) and download the `.dmg`.
 
-**Windows:** [Download the zip](https://github.com/303mtl/typoplugin303-releases/releases/download/win-v1.0.2/TYPOPLUGIN303-win.zip) (about 145 MB).
+**Windows:** [Download the zip](https://github.com/303mtl/typoplugin303-releases/releases/download/win-v1.0.6/TYPOPLUGIN303-win.zip) (about 145 MB).
 
 ## Installing on a Mac
 
