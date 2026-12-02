@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/303mtl/typoplugin303-releases/releases/download/v1.0.2/TYPOPLUGIN303.zip",
-  "dmg": "https://github.com/303mtl/typoplugin303-releases/releases/download/v1.0.2/TYPOPLUGIN303.dmg",
-  "notes": "Type a word and watch it react to the music, with block, grid, slice, glitch and scroll modes and live Syphon output for your VJ rig.\n\nThis version has a cleaner interface and one click auto updates. It now lives in its own release home.\n\nFirst launch: open System Settings, then Privacy and Security, and click Open Anyway. You need an Apple Silicon Mac on macOS 14 Sonoma or later.",
-  "date": "2026-10-13",
+  "version": "1.0.6",
+  "url": "https://github.com/303mtl/typoplugin303-releases/releases/download/v1.0.6/TYPOPLUGIN303.zip",
+  "dmg": "https://github.com/303mtl/typoplugin303-releases/releases/download/v1.0.6/TYPOPLUGIN303.dmg",
+  "notes": "Slices for Resolume Arena: the type reads your Advanced Output screens and slices live from Arena and lays the name out across the whole wall. Pick single screens or all of them.\n\nNew looks: LOOK LINE (white type and thin frames on a transparent background) and BG TRANSPARENT (key K): every look in white only, the rest goes to Arena as alpha. Set the layer blend to Alpha. Loop export in PRORES now writes ProRes 4444 with alpha.\n\nMONITOR IN: hear your audio input through the Mac output (use headphones with a microphone).\n\nMuch smoother output to Syphon and the app runs a lot lighter.\n\nFirst launch: open System Settings, then Privacy and Security, and click Open Anyway. You need an Apple Silicon Mac on macOS 14 Sonoma or later.",
+  "date": "2026-12-02",
   "win": {
     "version": "1.0.2",
     "url": "https://github.com/303mtl/typoplugin303-releases/releases/download/win-v1.0.2/TYPOPLUGIN303-win.zip",
